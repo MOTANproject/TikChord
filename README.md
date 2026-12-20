@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MOTANproject/TikChord/releases/latest/download/TikChord-Windows-x64.exe"><img src="media/download.png" height="46" alt="Скачать для Windows · Download for Windows"></a>
+  <a href="https://github.com/MOTANproject/TikChord/releases/latest/download/GUITAR_APP_RELEASE.zip"><img src="media/download.png" height="46" alt="Скачать для Windows · Download for Windows"></a>
   <a href="https://raw.githubusercontent.com/MOTANproject/TikChord/main/media/TikChord.mp4"><img src="media/watch.png" height="46" alt="Ролик · Watch the trailer"></a>
   <a href="https://www.donationalerts.com/r/tikchord"><img src="media/support.png" height="46" alt="Поддержать проект · Support TikChord"></a>
 </p>
@@ -25,11 +25,11 @@
 
 ### Первый запуск
 
-1. Скачайте [**TikChord для Windows 11 x64**](https://github.com/MOTANproject/TikChord/releases/latest/download/TikChord-Windows-x64.exe) (23,2 МиБ).
-2. Запустите **TikChord-Windows-x64.exe**. Нужен [Microsoft Edge WebView2 Runtime x64](https://developer.microsoft.com/microsoft-edge/webview2/). Устанавливать Python отдельно не нужно.
+1. Скачайте [**TikChord для Windows 11 x64**](https://github.com/MOTANproject/TikChord/releases/latest/download/GUITAR_APP_RELEASE.zip) (1,2 ГБ).
+2. Распакуйте **GUITAR_APP_RELEASE.zip** и запустите приложение. Нужен [Microsoft Edge WebView2 Runtime x64](https://developer.microsoft.com/microsoft-edge/webview2/). Устанавливать Python отдельно не нужно.
 3. Откройте демопесню или нажмите **+ Песня**. Переключатель **RU / EN** справа в шапке запоминает выбор.
 
-> Библиотека и прогресс хранятся в `%LOCALAPPDATA%\GuitarApp`. Для полной резервной копии закройте приложение и скопируйте эту папку. Интернет нужен для внешних ссылок и видео. Сборка без цифровой подписи. [Контрольная сумма SHA-256](https://github.com/MOTANproject/TikChord/releases/latest/download/SHA256SUMS.txt) · [Лицензии компонентов](https://github.com/MOTANproject/TikChord/releases/latest/download/Notices.zip)
+> Библиотека и прогресс хранятся в `%LOCALAPPDATA%\GuitarApp`. Для полной резервной копии закройте приложение и скопируйте эту папку. Интернет нужен для внешних ссылок и видео. Сборка без цифровой подписи. 
 
 ## English
 
@@ -42,11 +42,11 @@
 
 ### Getting started
 
-1. Download [**TikChord for Windows 11 x64**](https://github.com/MOTANproject/TikChord/releases/latest/download/TikChord-Windows-x64.exe) (23.2 MiB).
-2. Run **TikChord-Windows-x64.exe**. You’ll need the [Microsoft Edge WebView2 Runtime (x64)](https://developer.microsoft.com/microsoft-edge/webview2/). Python is bundled.
+1. Download [**TikChord for Windows 11 x64**](https://github.com/MOTANproject/TikChord/releases/latest/download/GUITAR_APP_RELEASE.zip) (1.2 GB).
+2. Extract **GUITAR_APP_RELEASE.zip** and run the app. You’ll need the [Microsoft Edge WebView2 Runtime (x64)](https://developer.microsoft.com/microsoft-edge/webview2/). Python is bundled.
 3. Select **RU / EN** at the top right. Your choice is saved. Try a demo song or use **+ Song** to add your own.
 
-> Your library and progress stay in `%LOCALAPPDATA%\GuitarApp`. Close TikChord and copy that folder for a full backup. External links and videos require internet access. This build is unsigned. [SHA-256 checksum](https://github.com/MOTANproject/TikChord/releases/latest/download/SHA256SUMS.txt) · [Third-party notices](https://github.com/MOTANproject/TikChord/releases/latest/download/Notices.zip)
+> Your library and progress stay in `%LOCALAPPDATA%\GuitarApp`. Close TikChord and copy that folder for a full backup. External links and videos require internet access. This build is unsigned. 
 
 ## Gallery
 
