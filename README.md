@@ -29,7 +29,7 @@ TikChord помогает найти удобные аппликатуры, по
 
 ### Начать играть
 
-Скачайте ZIP по кнопке выше, распакуйте **GUITAR_APP_RELEASE.zip** и запустите приложение. Нужен [Microsoft Edge WebView2 Runtime x64](https://developer.microsoft.com/microsoft-edge/webview2/); Python отдельно устанавливать не нужно.
+Скачайте ZIP по кнопке выше, распакуйте **GUITAR_APP_RELEASE.zip** и запустите приложение. Может потребоваться [Microsoft Edge WebView2 Runtime x64](https://developer.microsoft.com/microsoft-edge/webview2/); Python отдельно устанавливать не нужно.
 
 Откройте демопесню или нажмите **+ Песня**. Переключатель **RU / EN** в шапке запоминает выбор.
 
@@ -52,7 +52,7 @@ TikChord helps you find easier fingerings, choose a comfortable key and play thr
 
 ### Get playing
 
-Download the ZIP above, extract **GUITAR_APP_RELEASE.zip** and run the app. You'll need [Microsoft Edge WebView2 Runtime (x64)](https://developer.microsoft.com/microsoft-edge/webview2/); Python is bundled.
+Download the ZIP above, extract **GUITAR_APP_RELEASE.zip** and run the app. You may need [Microsoft Edge WebView2 Runtime (x64)](https://developer.microsoft.com/microsoft-edge/webview2/); Python is bundled.
 
 Open a demo song or use **+ Song** to add your own. The **RU / EN** choice at the top is saved.
 
