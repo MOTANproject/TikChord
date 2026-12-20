@@ -1,52 +1,64 @@
-<p align="center">
-  <img src="media/cover.jpg" width="100%" alt="TikChord — Гитарная студия / Guitar practice studio · Windows x64 · RU + EN">
-</p>
+# TikChord
 
-<p align="center">
-  <a href="https://github.com/MOTANproject/TikChord/releases/latest/download/GUITAR_APP_RELEASE.zip"><img src="media/download.png" height="46" alt="Скачать для Windows · Download for Windows"></a>
-  <a href="https://raw.githubusercontent.com/MOTANproject/TikChord/main/media/TikChord.mp4"><img src="media/watch.png" height="46" alt="Ролик · Watch the trailer"></a>
-  <a href="https://www.donationalerts.com/r/tikchord"><img src="media/support.png" height="46" alt="Поддержать проект · Support TikChord"></a>
-</p>
+**Песни · аккорды · практика**
+Guitar practice studio for Windows
 
-<p align="center">
-  <a href="#русский">Русский</a>　·　<a href="#english">English</a>　·　<a href="#gallery">Скриншоты / Screenshots</a>
-</p>
+[<img src="media/download.png" height="46" alt="Скачать / Download">](https://github.com/MOTANproject/TikChord/releases/latest/download/GUITAR_APP_RELEASE.zip)
 
-<a href="https://raw.githubusercontent.com/MOTANproject/TikChord/main/media/TikChord.mp4"><img align="right" width="185" src="media/demo.gif" alt="TikChord in action"></a>
+[Смотреть трейлер](https://raw.githubusercontent.com/MOTANproject/TikChord/main/media/TikChord.mp4) · [Поддержать проект](https://www.donationalerts.com/r/tikchord)
+
+Windows 11 x64 · RU / EN · ZIP ≈ 1,2 ГБ
+
+---
 
 ## Русский
 
-**Как сыграть G♯m без баррэ?** Поставьте каподастр на четвёртый лад и возьмите привычный Em. TikChord помогает найти такие аппликатуры, подобрать удобную тональность и пройти песню от первого аккорда до последней строки.
+### От первого аккорда до последней строки
 
-- **Песни.** Вставьте текст с аккордами и сохраните несколько вариантов. Переключайтесь между оригиналом, простой версией, электрогитарой и перебором. Для баса есть отдельные схемы.
-- **Подбор по записи.** Загрузите аудио и добавьте текст. Приложение анализирует первые пять минут на компьютере и предлагает расположение аккордов. Проверьте результат на слух.
-- **Тренировки.** Настройте гитару через микрофон, послушайте аккорд на интерактивном грифе и отработайте переход под метроном. Во время игры включите автопрокрутку.
-- **Прогресс.** Нажмите «Песня сыграна», чтобы получить XP. В дереве 30 навыков, в Battle Pass 100 уровней. Выставляйте гитары и медали на своей сцене.
+TikChord помогает найти удобные аппликатуры, подобрать тональность и пройти песню, не отвлекаясь на мышь.
 
-### Первый запуск
+**Песни** — вставляйте текст с аккордами и сохраняйте варианты: оригинал, простая версия, электрогитара, перебор и басовые схемы.
 
-1. Скачайте [**TikChord для Windows 11 x64**](https://github.com/MOTANproject/TikChord/releases/latest/download/GUITAR_APP_RELEASE.zip) (1,2 ГБ).
-2. Распакуйте **GUITAR_APP_RELEASE.zip** и запустите приложение. Нужен [Microsoft Edge WebView2 Runtime x64](https://developer.microsoft.com/microsoft-edge/webview2/). Устанавливать Python отдельно не нужно.
-3. Откройте демопесню или нажмите **+ Песня**. Переключатель **RU / EN** справа в шапке запоминает выбор.
+**Подбор по записи** — загрузите аудио и текст. Приложение анализирует первые пять минут на компьютере и предлагает расположение аккордов; проверьте результат на слух.
 
-> Библиотека и прогресс хранятся в `%LOCALAPPDATA%\GuitarApp`. Для полной резервной копии закройте приложение и скопируйте эту папку. Интернет нужен для внешних ссылок и видео. Сборка без цифровой подписи. 
+**Практика** — настройте гитару через микрофон, послушайте аккорды на интерактивном грифе и тренируйте переходы под метроном с автопрокруткой.
+
+**Прогресс** — отмечайте сыгранные песни, получайте XP, развивайте 30 навыков и проходите 100 уровней Battle Pass. Выставляйте гитары и медали на своей сцене.
+
+<img src="media/demo.gif" width="185" alt="TikChord в действии">
+
+### Начать играть
+
+Скачайте ZIP по кнопке выше, распакуйте **GUITAR_APP_RELEASE.zip** и запустите приложение. Нужен [Microsoft Edge WebView2 Runtime x64](https://developer.microsoft.com/microsoft-edge/webview2/); Python отдельно устанавливать не нужно.
+
+Откройте демопесню или нажмите **+ Песня**. Переключатель **RU / EN** в шапке запоминает выбор.
+
+Библиотека и прогресс хранятся в %LOCALAPPDATA%\GuitarApp. Для резервной копии закройте приложение и скопируйте папку. Интернет нужен для внешних ссылок и видео. Сборка без цифровой подписи.
+---
 
 ## English
 
-**Want to play G♯m without a barre?** Put a capo on the fourth fret and play an open Em shape. TikChord helps you find easier fingerings, choose a comfortable key and play through a song without reaching for the mouse.
+### From the first chord to the last line
 
-- **Songbook.** Paste lyrics with chords and keep multiple arrangements together. Switch between the original, simplified, electric and fingerstyle versions, or explore bass patterns.
-- **Audio analysis.** Load a recording and paste the lyrics. TikChord analyzes the first five minutes locally and suggests where the chords go. Check the result by ear.
-- **Practice.** Tune up with your microphone, hear a chord on the interactive fretboard and work on transitions with the metronome. Turn on auto-scroll when you’re ready to play.
-- **Progress.** Tap **Song played** to earn XP. Develop 30 skills, work through 100 Battle Pass levels and display your guitars and medals on stage.
+TikChord helps you find easier fingerings, choose a comfortable key and play through a song without reaching for the mouse.
 
-### Getting started
+**Songbook** — paste lyrics with chords and save arrangements. Switch between original, simplified, electric and fingerstyle versions, or explore bass patterns.
 
-1. Download [**TikChord for Windows 11 x64**](https://github.com/MOTANproject/TikChord/releases/latest/download/GUITAR_APP_RELEASE.zip) (1.2 GB).
-2. Extract **GUITAR_APP_RELEASE.zip** and run the app. You’ll need the [Microsoft Edge WebView2 Runtime (x64)](https://developer.microsoft.com/microsoft-edge/webview2/). Python is bundled.
-3. Select **RU / EN** at the top right. Your choice is saved. Try a demo song or use **+ Song** to add your own.
+**Audio analysis** — load a recording and paste the lyrics. TikChord analyzes the first five minutes locally and suggests where chords go. Check the result by ear.
 
-> Your library and progress stay in `%LOCALAPPDATA%\GuitarApp`. Close TikChord and copy that folder for a full backup. External links and videos require internet access. This build is unsigned. 
+**Practice** — tune with your microphone, hear chords on the interactive fretboard and work on transitions with the metronome. Turn on auto-scroll while playing.
+
+**Progress** — mark songs as played, earn XP, develop 30 skills and work through 100 Battle Pass levels. Display guitars and medals on your stage.
+
+### Get playing
+
+Download the ZIP above, extract **GUITAR_APP_RELEASE.zip** and run the app. You'll need [Microsoft Edge WebView2 Runtime (x64)](https://developer.microsoft.com/microsoft-edge/webview2/); Python is bundled.
+
+Open a demo song or use **+ Song** to add your own. The **RU / EN** choice at the top is saved.
+
+Your library and progress stay in %LOCALAPPDATA%\GuitarApp. Close TikChord and copy that folder for a full backup. External links and videos require internet access. This build is unsigned.
+
+---
 
 ## Gallery
 
