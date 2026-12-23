@@ -34,7 +34,7 @@ TikChord помогает найти удобные аппликатуры, по
 Откройте демопесню или нажмите **+ Песня**. Переключатель **RU / EN** в шапке запоминает выбор.
 
 Библиотека и прогресс хранятся в %LOCALAPPDATA%\GuitarApp. Для резервной копии закройте приложение и скопируйте папку. Интернет нужен для внешних ссылок и видео. Сборка без цифровой подписи.
-ВАЖНО: ЕСЛИ ПРИЛОЖЕНИЕ НЕ ЗАПУСКАЕТСЯ И ВЫСКАКИВАЕТ ОШИБКА, ТО: 1)НАЖМИТЕ ПО  
+ВАЖНО: ЕСЛИ ПРИЛОЖЕНИЕ НЕ ЗАПУСКАЕТСЯ И ВЫСКАКИВАЕТ ОШИБКА, ТО: 1)НАЖМИТЕ ПО  СВОЙСТВУ ПАПКИ АРХИВА И ВНИЗУ ПОСТАВЬТЕ ГАЛОЧКУ "РАЗБЛОКИРОВАТЬ"  И ПРИМЕНИТЬ 2) ВОЗМОЖНО ПРИДЕТЬСЯ ОТКЛЮЧИТЬ АНТИВИРУС
 ---
 
 ## English
@@ -58,6 +58,11 @@ Download the ZIP above, extract **GUITAR_APP_RELEASE.zip** and run the app. You 
 Open a demo song or use **+ Song** to add your own. The **RU / EN** choice at the top is saved.
 
 Your library and progress stay in %LOCALAPPDATA%\GuitarApp. Close TikChord and copy that folder for a full backup. External links and videos require internet access. This build is unsigned.
+
+**IMPORTANT: IF THE APPLICATION DOESN'T START AND AN ERROR MESSAGE POPS UP:**
+
+1. Right-click the archive file, open **Properties**, scroll down, check the **"Unblock"** box, and click **Apply**.
+2. You may also need to temporarily disable your antivirus software.
 
 ---
 
